@@ -1,0 +1,30 @@
+{
+  "$schema": "../manifest.schema.json",
+  "name": "search-console",
+  "publisher": "ster-software",
+  "displayName": "Search Console",
+  "version": "0.1.0",
+  "description": "Zoekprestaties van je sites uit Google Search Console in Stellar, en tools waarmee agents ze lezen.",
+  "repository": "Ster-Software/stellar-search-console",
+  "icon": "icon.png",
+  "main": "main.mjs",
+  "mcp": "mcp.mjs",
+  "engines": {
+    "stellar": ">=2.0.3"
+  },
+  "permissions": [
+    "network"
+  ],
+  "panels": [
+    {
+      "id": "search-console",
+      "title": "Search Console"
+    }
+  ],
+  "commands": [
+    {
+      "id": "search-console.open",
+      "title": "%commandOpen%"
+    }
+  ]
+}
